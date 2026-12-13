@@ -69,11 +69,8 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="438" height="501" alt="image" src="https://github.com/user-attachments/assets/82864b2a-5933-466c-ac47-377ebe168503" />
 
-## Graph
-
-*(Include your own graph relevant to the experiment.)*
 
 ## Precautions
 
@@ -90,4 +87,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+sucessful calculation of reflex klystron
